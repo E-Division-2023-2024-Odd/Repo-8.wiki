@@ -1,0 +1,38 @@
+NEED STATEMENT:
+
+a tennis trainer wants to train his player for the upcoming matches.Due to the lack of trainers he wishes to go for automatic ball launching machine
+
+1.1 QUESTION AND ANSWER
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+SL NO | QUESTIONS | ANSWERS | OBJECTIVE/FUNCTION/CONSTRAINT
+-- | -- | -- | --
+1 | what is your budget? | Affordable(low) | objective
+2 | Should it be automatic or semi-automatic? | Semi-automatic | function
+3 | should it be portable or not? | Portable | objective
+4 | Do you want safety measures or not? | Safety measures are needed | function
+5 | what angle should the ball shoot? | 0-180 degrees | constraint
+6 | At what speed it should launch the ball? | 0-16meters | constraint
+7 | What type of ball launcher do you need? | tennis ball | objective
+8 | what should be the capacity of ball launcher? | 10-20balls | constraint
+9 | Time required to launch the next ball? | Maximum 1min | constraint
+10 | Do you want it to auto refill or manual refill? | Auto refill | function
+11 | What is the maximum range of ball launcher? | 100 meters | constraint
+12 | should it move ? | yes | function
+13 | does ball launcher use electricity/battery | battery | objective
+14 | what is average battery life | 20-30 minutes | constraint
+15 | can it be used both indoor and outdoor | both | objective
+16 | recommended age for usage | 10 + age | constraint
+17 | what type of ball launcher do you need? | tennis ball launcher | objective+ constraint
+18 | can ball launcher be controlled remotely | yes via smartphone apps | function
+19 | does it need regular maintainance | yes ,regular cleaning and ocasional lubrication is required | objective
+20 | does it provide resistance to weather conditions | yes resistant to outdoor play in any weather condition | function+objective
+
+<!--EndFragment-->
+</body>
+</html>
+
+1.2 BASIC SURVEY AND REQUIREMENTS
