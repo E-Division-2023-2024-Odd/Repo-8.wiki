@@ -113,3 +113,8 @@ SI no | Functions
 
 </google-sheets-html-origin>
  
+
+PROBLEM DEFINITION 1.2:
+
+Design a semi-atuomatic ball launcher which is affordable and portable also user freindly.The launcher should have minimum capacity of 50 balls,the angle should range from 0-180 degree having speed of 10-16m/pm.It should travel upto 100meters with a maximum of 1minute time interval     
+
