@@ -36,3 +36,15 @@ SL NO | QUESTIONS | ANSWERS | OBJECTIVE/FUNCTION/CONSTRAINT
 </html>
 
 1.2 BASIC SURVEY AND REQUIREMENTS
+
+<google-sheets-html-origin style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-tap-highlight-color: rgba(26, 26, 26, 0.3); -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">
+
+Si no | Observation | Requirements
+-- | -- | --
+1 | Weight of launcher | It should be portable
+2 | No of operations | It should work accurately any no of times
+3 | Cost | It should be low budy
+4 | No of balls that can be launched | The machine should launch one ball per 30 sec
+5 | Materials to be used | Materials used should be light weight,non toxic,good quality
+
+</google-sheets-html-origin>
