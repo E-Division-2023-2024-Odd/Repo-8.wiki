@@ -69,12 +69,12 @@ SI no | objectives
 
 </google-sheets-html-origin>
 
-PROBLEM Definition version 1.1:
+**# PROBLEM DEFINITION VERSION 1.1:**
 
 Design a semi-atuomatic ball launcher which is affordable and portable also user freindly.       
 
 
-1.4 IDENTIFY CONSTRAINTS 
+**# 1.4 IDENTIFY CONSTRAINTS** 
 
 <google-sheets-html-origin style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-tap-highlight-color: rgba(26, 26, 26, 0.3); -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">
 
@@ -92,7 +92,7 @@ SI no | Constraints
 
 </google-sheets-html-origin>
 
-1.5 ESTABLISH FUNCTION
+**# 1.5 ESTABLISH FUNCTION**
 
 
 
@@ -114,7 +114,7 @@ SI no | Functions
 </google-sheets-html-origin>
  
 
-PROBLEM DEFINITION 1.2:
+**# PROBLEM DEFINITION VERSION 1.2:**
 
 Design a semi-atuomatic ball launcher which is affordable and portable also user freindly.The launcher should have minimum capacity of 50 balls,the angle should range from 0-180 degree having speed of 10-16m/pm.It should travel upto 100meters with a maximum of 1minute time interval     
 
