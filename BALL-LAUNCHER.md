@@ -48,3 +48,24 @@ Si no | Observation | Requirements
 5 | Materials to be used | Materials used should be light weight,non toxic,good quality
 
 </google-sheets-html-origin>
+
+**# 1.3 IDENTIFYING CLIENTS OBJECTIVES**
+
+
+<google-sheets-html-origin style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-tap-highlight-color: rgba(26, 26, 26, 0.3); -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">
+
+SI no | objectives
+-- | --
+1 | Design and build a functional ball launcher prototype
+2 | Ensure the ball launcher is safe
+3 | Achieve accurate ball launching
+4 | Allow user to adjust launch angle and distance
+5 | Implement innovative features
+6 | Develop the launcher within a reasonable budget
+7 | Consider eco friendly materials
+8 | Pay attention to design aesthetics
+9 | Create beginners friendly guide
+10 | Integrate the launcher with smart phone apps
+
+</google-sheets-html-origin>
+ 
