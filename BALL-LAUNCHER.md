@@ -71,5 +71,45 @@ SI no | objectives
 
 PROBLEM Definition version 1.1:
 
+Design a semi-atuomatic ball launcher which is affordable and portable also user freindly.       
 
+
+1.4 IDENTIFY CONSTRAINTS 
+
+<google-sheets-html-origin style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-tap-highlight-color: rgba(26, 26, 26, 0.3); -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">
+
+SI no | Constraints
+-- | --
+1 | Machine should be light weight.
+2 | It should have capability of launching one ball per minute.
+3 | The machine should work 20minutes continuously.
+4 | Cost of the machine should be within 5000/-.
+5 | It should have capacity to store 50balls.
+6 | It should cover maximum 100meters of distance.
+7 | The ball should be launched at a speed of 70m/pm
+8 | The launcher should have a mechanism to control the speed of the launched ball acc urately
+9 | The launcher should be durable enough to withstand regular use over an extended
+
+</google-sheets-html-origin>
+
+1.5 ESTABLISH FUNCTION
+
+
+
+<google-sheets-html-origin style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-tap-highlight-color: rgba(26, 26, 26, 0.3); -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">
+
+SI no | Functions
+-- | --
+1 | Adjustable launch distance
+2 | Remote control
+4 | Rechargeable batteries
+5 | Timer function- launches balls at specific intervals or time intervals
+6 | Mobile app integration
+7 | Water resistance design
+8 | Launch counter-keeps track of number of launches
+9 | Voice command
+10 | 360 Degree Rotation
+11 | Easy maintenance
+
+</google-sheets-html-origin>
  
