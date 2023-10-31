@@ -1,6 +1,8 @@
+**# 4.1 ESTABLISHING FUNCTION**
+
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 SI no | Functions
 -- | --
@@ -16,5 +18,58 @@ SI no | Functions
 10 | Easy maintenance
 
 <!--EndFragment-->
+
 </body>
-</html>
+</html>   
+
+
+**# 4.1 FUNCTION TREE**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![70d59b57-355c-4e45-98ba-7bad7d27aa42](https://github.com/E-Division-2023-2024-Odd/Repo-8/assets/147637788/478ad0c6-1d2d-4374-a37d-8c770dd1068a)
+
+
+
+
+
+
+
+
+**# # 4.3 MORPHOLOGICAL CHART**
+
+
+
+
+
+
+
+
+
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-8/assets/147637788/0bd7d192-4c9d-47e1-8034-512a24ff3ba5)
+
+
+
+
+
+
+
+
