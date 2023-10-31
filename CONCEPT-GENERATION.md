@@ -75,6 +75,31 @@ SI no | Functions
 
 **# 4.4 CONCEPT GENERATION**
 
+**# DESIGN 1 **
 
 
 
+![d5168fb8-64ad-44b9-9d4a-7bc28205a3cc](https://github.com/E-Division-2023-2024-Odd/Repo-8/assets/147637788/695ec2f2-5e90-445b-aea0-3a0f95837565)
+
+
+**DESIGN 2**
+
+
+![7f977515-620c-4048-9477-2c882f95684e](https://github.com/E-Division-2023-2024-Odd/Repo-8/assets/147637788/ac4675c9-dd57-49c4-b79c-11268bf869dd)
+
+
+**# DESIGN 3**
+
+
+![744e0fae-a603-4d43-b3af-484852bf8822](https://github.com/E-Division-2023-2024-Odd/Repo-8/assets/147637788/81c153ee-8fc5-4471-aef2-e4242f893c22)
+
+
+**# DESING 4 **
+
+![a9d13486-6eda-466f-bad4-b4a5133f87ce](https://github.com/E-Division-2023-2024-Odd/Repo-8/assets/147637788/ec33314e-003f-4d43-913d-f58d2d2cc739)
+
+
+**# DESING 5**
+
+
+![4a1e1456-6e48-4b74-a059-9b48b4745679](https://github.com/E-Division-2023-2024-Odd/Repo-8/assets/147637788/6acb3bd2-8f76-443f-a64a-7dd138ed28d8)
